@@ -1,10 +1,11 @@
 # VLAN Configuration and Inter-VLAN Routing Using Cisco Packet Tracer
 
-**Course:** CYBE 6117 – Network System Administration and Security 
+**Course:** CYBE 6117 – Network System Administration and Security
+
 **Institution:** NATIONAL HIGHER POLYTECHNIC INSTITUTE | University of Bamenda | CENTER FOR CYBERSECURITY AND MATHEMATICAL CRYPTOLOGY
 **Academic Year:** 2026/2027  
 **Student:** KWENA LUCIEN FAI  
-**Option:** PMC
+**Option:** Professional Masters In cybersecurity (PMC).
 
 ---
 
