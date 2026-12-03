@@ -113,7 +113,32 @@ The following tests were performed:
 
 Packet Simulation was also used to inspect network traffic, including ARP, ICMP, DNS, TCP and HTTP packets, as well as the IEEE 802.1Q VLAN tag.
 
-## 8. Learning Outcomes
+
+## 8. Practical Evidence
+
+The following screenshots demonstrate key stages of the network configuration, testing and verification.
+
+### 8.1 Completed Network Topology
+
+![Completed Network Topology](screenshots/13-completed-network-topology.png)
+
+### 8.2 VLAN Configuration
+
+![VLAN Verification](screenshots/02-vlan-verification.png)
+
+### 8.3 Inter-VLAN Connectivity
+
+![Inter-VLAN Connectivity](screenshots/08-inter-vlan-connectivity.png)
+
+### 8.4 DNS and HTTP Services
+
+![HTTP Access by Domain](screenshots/11-http-access-by-domain.png)
+
+### 8.5 Packet Simulation and VLAN Tagging
+
+![Packet Simulation](screenshots/12-packet-simulation.png)
+
+## 9. Learning Outcomes
 
 Through this practical exercise, the following concepts were demonstrated:
 
@@ -124,7 +149,7 @@ Through this practical exercise, the following concepts were demonstrated:
 - DNS name resolution and HTTP service access.
 - Network connectivity testing and packet inspection.
 
-## 9. Project File
+## 10. Project File
 
 The complete Cisco Packet Tracer project is available in this repository:
 
