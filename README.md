@@ -1,7 +1,7 @@
 # VLAN Configuration and Inter-VLAN Routing Using Cisco Packet Tracer
 
 **Course:** CYBE 6117 – Network System Administration and Security 
-**Institution:** University of Bamenda  CENTER FOR CYBERSECURITY AND MATHEMATICAL CRYPTOLOGY
+**Institution:** NATIONAL HIGHER POLYTECHNIC INSTITUTE | University of Bamenda | CENTER FOR CYBERSECURITY AND MATHEMATICAL CRYPTOLOGY
 **Academic Year:** 2026/2027  
 **Student:** KWENA LUCIEN FAI  
 **Option:** PMC
@@ -135,4 +135,4 @@ Download the file and open it using Cisco Packet Tracer to inspect the topology 
 
 **Author:** KWENA LUCIEN FAI  
 **Course:** CYBE 6117  
-**Institution:** University of Bamenda
+**Institution:** NATIONAL HIGHER POLYTECHNIC INSTITUTE Bamenda. | CENTER FOR CYBERSECURITY AND MATHEMATICAL CRYPTOLOGY.
